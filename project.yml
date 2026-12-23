@@ -1,0 +1,14 @@
+name: MojaApka
+options:
+  bundleIdPrefix: com.januszkoper
+targets:
+  MojaApka:
+    type: application
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources: [Sources]
+    settings:
+      GENERATE_INFOPLIST_FILE: YES
+      INFOPLIST_KEY_UILaunchScreen_Generation: YES
+      CURRENT_PROJECT_VERSION: 1
+      MARKETING_VERSION: "1.0"
